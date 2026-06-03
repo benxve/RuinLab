@@ -1,0 +1,7 @@
+# Gambler's Ruin Interactive Narrative Simulation
+# Core dependencies for the Streamlit application
+# Install with: pip install -r requirements.txt
+
+streamlit>=1.15.0
+plotly>=5.10.0
+numpy>=1.22.0
